@@ -1,0 +1,552 @@
+[
+  {
+    "id": "menu_001",
+    "category": "Biryani",
+    "icon": "🍚",
+    "items": [
+      {
+        "id": "item_001",
+        "name": "Hyderabadi Chicken Dum Biryani",
+        "description": "Tender chicken marinated in aromatic spices, slow-cooked with long-grain basmati rice in the traditional dum style",
+        "price_inr": 289,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-chicken.jpg",
+        "spice_level": "medium",
+        "tags": ["bestseller", "non-veg"],
+        "serves": 1,
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_002",
+        "name": "Royal Mutton Dum Biryani",
+        "description": "Succulent mutton pieces with aged basmati rice, cooked with saffron, fried onions, and traditional Hyderabadi masala",
+        "price_inr": 385,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-mutton.jpg",
+        "spice_level": "hot",
+        "tags": ["signature", "non-veg"],
+        "serves": 1,
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_003",
+        "name": "Special Veg Dum Biryani",
+        "description": "Fresh seasonal vegetables and paneer cooked with fragrant basmati rice, mint, and Hyderabadi spices in dum style",
+        "price_inr": 259,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/biryani-veg.jpg",
+        "spice_level": "mild",
+        "tags": ["veg", "popular"],
+        "serves": 1,
+        "source": "https://www.justdial.com/Hyderabad/Paradise-Food-Court",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_004",
+        "name": "Special Royal Chicken Biryani",
+        "description": "Paradise's premium biryani with whole chicken pieces, exotic spices, rose water, and kewra essence — a royal experience",
+        "price_inr": 385,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-royal.jpg",
+        "spice_level": "medium",
+        "tags": ["premium", "signature", "non-veg"],
+        "serves": 1,
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_005",
+        "name": "Gongura Chicken Biryani",
+        "description": "A tangy twist on the classic dum biryani using fresh sorrel (gongura) leaves with tender chicken pieces",
+        "price_inr": 289,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-gongura.jpg",
+        "spice_level": "hot",
+        "tags": ["regional", "non-veg"],
+        "serves": 1,
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_006",
+        "name": "Paneer Dum Biryani",
+        "description": "Creamy paneer cubes marinated in yogurt and spices, layered with saffron basmati rice in dum style",
+        "price_inr": 279,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/biryani-paneer.jpg",
+        "spice_level": "mild",
+        "tags": ["veg"],
+        "serves": 1,
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_007",
+        "name": "Chicken Dum Biryani Family Pack",
+        "description": "Our signature chicken dum biryani — large serving for the whole family with raita and salan",
+        "price_inr": 799,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-family.jpg",
+        "spice_level": "medium",
+        "tags": ["family", "non-veg", "popular"],
+        "serves": "3-4",
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_008",
+        "name": "Mutton Biryani Jumbo Pack",
+        "description": "Large party-size portion of slow-cooked mutton dum biryani with accompaniments",
+        "price_inr": 1749,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/biryani-jumbo.jpg",
+        "spice_level": "hot",
+        "tags": ["party", "jumbo", "non-veg"],
+        "serves": "4-5",
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_002",
+    "category": "Starters",
+    "icon": "🍢",
+    "items": [
+      {
+        "id": "item_101",
+        "name": "Chicken 65",
+        "description": "Deep-fried crispy chicken chunks marinated in ginger, garlic, red chillies and curry leaves — Paradise's iconic starter",
+        "price_inr": 319,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/chicken-65.jpg",
+        "spice_level": "hot",
+        "tags": ["bestseller", "non-veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_102",
+        "name": "Chicken Drumsticks (6 Pcs)",
+        "description": "Juicy chicken drumsticks marinated in spicy masala and deep-fried to golden perfection",
+        "price_inr": 299,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/drumsticks.jpg",
+        "spice_level": "medium",
+        "tags": ["non-veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_103",
+        "name": "Prawn 65",
+        "description": "Crispy fried prawns tossed with curry leaves, green chillies, and tangy masala",
+        "price_inr": 379,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/prawn-65.jpg",
+        "spice_level": "hot",
+        "tags": ["seafood", "non-veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_104",
+        "name": "Paneer 65",
+        "description": "Soft paneer cubes battered in spiced chickpea flour, deep-fried and tossed with aromatics",
+        "price_inr": 299,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/paneer-65.jpg",
+        "spice_level": "medium",
+        "tags": ["veg", "popular"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_105",
+        "name": "Mushroom 65",
+        "description": "Crispy fried mushrooms seasoned with South Indian spices, curry leaves and tangy lemon",
+        "price_inr": 279,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/mushroom-65.jpg",
+        "spice_level": "medium",
+        "tags": ["veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_106",
+        "name": "Tawa Mutton Fry",
+        "description": "Tender mutton pieces cooked on a flat tawa with onions, tomatoes, and special spices",
+        "price_inr": 399,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/tawa-mutton.jpg",
+        "spice_level": "hot",
+        "tags": ["non-veg", "specialty"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_107",
+        "name": "Baby Corn Manchurian",
+        "description": "Crispy baby corn in tangy Indo-Chinese Manchurian sauce with bell peppers and spring onions",
+        "price_inr": 259,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/babycorn-manchurian.jpg",
+        "spice_level": "mild",
+        "tags": ["veg", "indo-chinese"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_003",
+    "category": "Kebabs",
+    "icon": "🍖",
+    "items": [
+      {
+        "id": "item_201",
+        "name": "Zafrani Kalmi Kebab",
+        "description": "Tender chicken drumsticks marinated in saffron-infused cream and spices, slow-cooked in tandoor",
+        "price_inr": 430,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/kalmi-kebab.jpg",
+        "spice_level": "mild",
+        "tags": ["tandoor", "premium", "non-veg"],
+        "serves": "4 pcs",
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_202",
+        "name": "Chicken Reshmi Kebab",
+        "description": "Silky smooth boneless chicken kebab marinated in cream, cheese, and mild spices — melt-in-mouth texture",
+        "price_inr": 399,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/reshmi-kebab.jpg",
+        "spice_level": "mild",
+        "tags": ["tandoor", "boneless", "non-veg"],
+        "serves": "8 pcs",
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_203",
+        "name": "Mutton Seekh Kebab",
+        "description": "Freshly minced mutton mixed with herbs and spices, skewered and grilled over charcoal",
+        "price_inr": 460,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/seekh-kebab.jpg",
+        "spice_level": "medium",
+        "tags": ["charcoal-grilled", "non-veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_204",
+        "name": "Guntur Chicken Tikka Kebab",
+        "description": "Marinated chicken tikka with fiery Guntur chilli paste and thick yogurt — bold Andhra flavours",
+        "price_inr": 380,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/guntur-tikka.jpg",
+        "spice_level": "extra-hot",
+        "tags": ["spicy", "regional", "non-veg"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_205",
+        "name": "Non-Veg Kebab Starter Pack",
+        "description": "Party platter: 8 pcs Chicken Tikka, 4 pcs Guntur Chicken Tikka, 4 pcs Chicken Garlic, 4 pcs Chicken Reshmi",
+        "price_inr": 999,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/kebab-platter.jpg",
+        "spice_level": "medium",
+        "tags": ["party", "platter", "non-veg", "value"],
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-restaurant",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_004",
+    "category": "Haleem",
+    "icon": "🫕",
+    "items": [
+      {
+        "id": "item_301",
+        "name": "Mutton Haleem",
+        "description": "Slow-cooked for 12+ hours — 100% goat meat blended with wheat, lentils, and exotic spices. A Hyderabadi delicacy",
+        "price_inr": 269,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/mutton-haleem.jpg",
+        "spice_level": "medium",
+        "tags": ["signature", "slow-cooked", "non-veg"],
+        "note": "Seasonal — available predominantly during Ramadan and peak season",
+        "source": "https://ap7am.com/paradise-haleem-2024",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_302",
+        "name": "Chicken Haleem",
+        "description": "Tender chicken slow-cooked with wheat, pearl barley, and a blend of secret spices — topped with fried onions and lime",
+        "price_inr": 219,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/chicken-haleem.jpg",
+        "spice_level": "medium",
+        "tags": ["signature", "non-veg"],
+        "note": "Seasonal — available predominantly during Ramadan and peak season",
+        "source": "https://ap7am.com/paradise-haleem-2024",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_303",
+        "name": "Dry Fruit Mutton Haleem",
+        "description": "Premium haleem garnished with cashews, almonds, and raisins — an elevated Royal version of the classic",
+        "price_inr": 329,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/dryfruit-haleem.jpg",
+        "spice_level": "medium",
+        "tags": ["premium", "seasonal", "non-veg"],
+        "note": "Seasonal — available predominantly during Ramadan and peak season",
+        "source": "https://www.swiggy.com/city/hyderabad/paradise-food-court-miyapur",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_005",
+    "category": "Curries & Gravies",
+    "icon": "🍛",
+    "items": [
+      {
+        "id": "item_401",
+        "name": "Chicken Korma",
+        "description": "Rich, creamy chicken curry cooked in a cashew-based gravy with aromatic spices and saffron",
+        "price_inr": 330,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/chicken-korma.jpg",
+        "spice_level": "mild",
+        "tags": ["signature", "non-veg"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_402",
+        "name": "Mutton Masala",
+        "description": "Slow-cooked mutton in a bold, spicy onion-tomato gravy with whole spices",
+        "price_inr": 380,
+        "currency": "INR",
+        "veg": false,
+        "image": "/images/menu/mutton-masala.jpg",
+        "spice_level": "hot",
+        "tags": ["non-veg", "popular"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_403",
+        "name": "Paneer Butter Masala",
+        "description": "Soft paneer in a rich, buttery tomato-cream gravy with Kashmiri chilli",
+        "price_inr": 290,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/paneer-butter-masala.jpg",
+        "spice_level": "mild",
+        "tags": ["veg", "popular"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_404",
+        "name": "Dal Tadka",
+        "description": "Yellow lentils tempered with ghee, cumin, garlic, and dried red chillies",
+        "price_inr": 180,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/dal-tadka.jpg",
+        "spice_level": "mild",
+        "tags": ["veg", "comfort"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_006",
+    "category": "Breads",
+    "icon": "🫓",
+    "items": [
+      {
+        "id": "item_501",
+        "name": "Tandoori Roti",
+        "description": "Whole wheat flatbread baked fresh in a clay tandoor oven",
+        "price_inr": 35,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/tandoori-roti.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "bread"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_502",
+        "name": "Butter Naan",
+        "description": "Soft leavened bread brushed with butter, baked to golden perfection in the tandoor",
+        "price_inr": 50,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/butter-naan.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "bread", "popular"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_503",
+        "name": "Garlic Naan",
+        "description": "Fluffy naan topped with roasted garlic and fresh coriander",
+        "price_inr": 65,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/garlic-naan.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "bread"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_007",
+    "category": "Desserts",
+    "icon": "🍮",
+    "items": [
+      {
+        "id": "item_601",
+        "name": "Qubani ka Meetha",
+        "description": "Traditional Hyderabadi dessert — slow-cooked apricot puree served with cream or custard",
+        "price_inr": 120,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/qubani-meetha.jpg",
+        "spice_level": "none",
+        "tags": ["traditional", "veg", "hyderabadi"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_602",
+        "name": "Double ka Meetha",
+        "description": "Classic Hyderabadi bread pudding made with fried bread, milk, sugar, and aromatic saffron",
+        "price_inr": 110,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/double-ka-meetha.jpg",
+        "spice_level": "none",
+        "tags": ["traditional", "veg", "hyderabadi"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_603",
+        "name": "Gulab Jamun (2 Pcs)",
+        "description": "Soft milk-solid dumplings soaked in rose-flavoured sugar syrup, served warm",
+        "price_inr": 70,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/gulab-jamun.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "popular"],
+        "source": "https://www.justdial.com/Hyderabad/Paradise-Food-Court",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_604",
+        "name": "Osmania Biscuits Box (500g)",
+        "description": "Iconic Hyderabadi biscuits — buttery, mildly sweet, perfect with Irani chai",
+        "price_inr": 165,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/osmania-biscuits.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "hyderabadi", "bakery"],
+        "source": "https://www.justdial.com/Hyderabad/Paradise-Food-Court",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "menu_008",
+    "category": "Beverages",
+    "icon": "🥤",
+    "items": [
+      {
+        "id": "item_701",
+        "name": "Irani Chai",
+        "description": "The legendary Hyderabadi Irani chai — aromatic tea brewed with milk and cardamom, served in kullad",
+        "price_inr": 40,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/irani-chai.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "heritage", "beverage"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_702",
+        "name": "Fresh Lime Soda",
+        "description": "Freshly squeezed lime with chilled soda, black salt, and jeera",
+        "price_inr": 60,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/lime-soda.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "beverage", "refreshing"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      },
+      {
+        "id": "item_703",
+        "name": "Lassi",
+        "description": "Traditional thick yogurt drink, available sweet or salted",
+        "price_inr": 80,
+        "currency": "INR",
+        "veg": true,
+        "image": "/images/menu/lassi.jpg",
+        "spice_level": "none",
+        "tags": ["veg", "beverage"],
+        "source": "https://www.paradisefoodcourt.in/menu.html",
+        "fetched_at": "2025-01-10T00:00:00Z"
+      }
+    ]
+  }
+]

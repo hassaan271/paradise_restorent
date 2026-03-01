@@ -1,0 +1,38 @@
+{
+    "name": "Paradise Restaurant",
+    "short_name": "Paradise",
+    "description": "Hyderabad's iconic biryani since 1953",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#1a0a00",
+    "theme_color": "#f5831f",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "categories": [
+        "food",
+        "restaurant"
+    ],
+    "screenshots": [
+        {
+            "src": "/images/og-image.jpg",
+            "sizes": "1200x630",
+            "type": "image/jpeg"
+        }
+    ]
+}
